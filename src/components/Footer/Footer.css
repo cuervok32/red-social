@@ -1,0 +1,17 @@
+.footer__primary {
+  background-color: #1e4a6b;
+  color: white;
+  padding: 32px 16px;
+  text-align: center;
+}
+
+.footer__secondary {
+  background-color: #0a2a3b;
+  color: white;
+  padding: 16px;
+  text-align: center;
+}
+
+.footer__secondary a {
+  color: white;
+}
